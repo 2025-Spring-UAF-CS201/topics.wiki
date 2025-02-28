@@ -53,3 +53,20 @@ if x >= 0 {
   // do something else
 }
 ```
+
+* Parts of a function
+  - name
+  - parameter list
+  - return type
+  - body
+
+```swift
+func doSomething(x: Int, y: Int) -> Bool {
+
+   var result = true
+
+   // some code goes here
+
+   return result
+}
+```
