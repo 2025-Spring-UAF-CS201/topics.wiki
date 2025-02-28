@@ -14,10 +14,32 @@ let numbers = [1, 10, -5, 700]
 
 * control flow
   - for loop
+  - while loop
+  - if, else, else if
 
 ```swift
 var x = 0
 while x < 100 {
    x += 10
+}
+```
+
+Explain the difference between these two chunks of code:
+
+```swift
+if x <= 0 {
+  // do something
+} else {
+  // do something else
+}
+```
+
+```swift
+if x <= 0 {
+  // do something
+}
+
+if x >= 0 {
+  // do something else
 }
 ```
