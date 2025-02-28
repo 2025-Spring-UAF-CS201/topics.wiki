@@ -75,6 +75,7 @@ func doSomething(x: Int, y: Int) -> Bool {
 ## User-defined data types
 
 * enum
+* struct
 
 ```swift
 enum Directions {
@@ -88,4 +89,13 @@ switch d {
   case Directions.north: print("Going north")
   default:               print("I don't care about east and west")
 }
+```
+
+```swift
+struct Person {
+  let first : String
+  let last : String
+}
+
+let prof = Person(first: "Lane", last: "Schwartz")
 ```
