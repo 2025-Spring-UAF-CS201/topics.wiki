@@ -18,6 +18,7 @@ let numbers = [1, 10, -5, 700]
   - if, else, else if
   - switch..case
   - optional binding
+  - break
 
 
 ```swift
