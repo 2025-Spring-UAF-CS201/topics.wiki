@@ -121,3 +121,4 @@ let prof = Person(first: "Lane", last: "Schwartz")
 * CommandLine.arguments
 * CustomStringConvertible
 * initializers
+* difference between a member variable (properties) and other variables
