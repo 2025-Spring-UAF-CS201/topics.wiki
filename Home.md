@@ -101,9 +101,13 @@ switch d {
 ```
 
 ```swift
-struct Person {
+struct Person : CustomStringConvertible {
   let first : String
   let last : String
+
+  var description : String {
+     return "\(first), \(last)"
+  }
 }
 
 let prof = Person(first: "Lane", last: "Schwartz")
@@ -115,3 +119,5 @@ let prof = Person(first: "Lane", last: "Schwartz")
 * print()
 * string interpolation `let s = "The answer is \(6 * 9)"`
 * CommandLine.arguments
+* CustomStringConvertible
+* initializers
