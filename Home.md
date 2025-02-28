@@ -100,3 +100,10 @@ struct Person {
 
 let prof = Person(first: "Lane", last: "Schwartz")
 ```
+
+## Input and output
+
+* readLine()
+* print()
+* string interpolation `let s = "The answer is \(6 * 9)"`
+* CommandLine.arguments
