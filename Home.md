@@ -76,12 +76,20 @@ func doSomething(x: Int, y: Int) -> Bool {
 ## User-defined data types
 
 * enum
+  - rawValue
 * struct
 
 ```swift
 enum Directions {
    case north, south, east, west
 }
+
+enum Planets : Int {
+  case mercury = 1
+  case venus = 2
+}
+
+print(Planets.venus.rawValue)
 
 let d = Directions.north
 
