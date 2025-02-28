@@ -16,6 +16,7 @@ let numbers = [1, 10, -5, 700]
   - for loop
   - while loop
   - if, else, else if
+  - switch..case
   - optional binding
 
 
@@ -68,5 +69,23 @@ func doSomething(x: Int, y: Int) -> Bool {
    // some code goes here
 
    return result
+}
+```
+
+## User-defined data types
+
+* enum
+
+```swift
+enum Directions {
+   case north, south, east, west
+}
+
+let d = Directions.north
+
+switch d {
+  case Directions.south: print("South")
+  case Directions.north: print("Going north")
+  default:               print("I don't care about east and west")
 }
 ```
