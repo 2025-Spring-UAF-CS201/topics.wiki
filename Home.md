@@ -16,6 +16,16 @@ let numbers = [1, 10, -5, 700]
   - for loop
   - while loop
   - if, else, else if
+  - optional binding
+
+
+```swift
+if let x = Int("XVIII") {
+  // do something
+} else {
+  // do something else
+}
+```
 
 ```swift
 var x = 0
