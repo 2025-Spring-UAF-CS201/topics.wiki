@@ -85,3 +85,20 @@ let widthLabel = label + width
 //
 // let widthLabel = label + String(width)
 ```
+
+## Sample D-4
+
+```swift
+// Create a variable of type Int
+//
+// Use String interpolation 
+//   to print a message that includes 
+//   that integer value
+
+let apples = 3
+
+print("I have \(apples) apples")
+
+// This will print:
+// I have 3 apples
+```
