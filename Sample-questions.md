@@ -105,6 +105,7 @@ print("I have \(apples) apples")
 
 ## D-4
 
+```swift
 // 1) Write a function 
 //    called isOdd 
 //    that takes an Int as a parameter
@@ -134,3 +135,4 @@ if isOdd(number: 7) {
 // - function parameters: (number: Int)
 // - function return type: Bool
 // - function body: everything between {}
+```
