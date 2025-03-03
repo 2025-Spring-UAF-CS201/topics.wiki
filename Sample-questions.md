@@ -1,5 +1,7 @@
 # Part D
 
+## Sample D-0
+
 ```swift
 // Write hello world in Swift
 print("Hello, world")
@@ -17,6 +19,8 @@ print("Hello, world")
 // ./d0
 ```
 
+## Sample D-1
+
 ```swift
 // Write a simple program
 //
@@ -32,4 +36,28 @@ print(greeting) // Will print Hello
 greeting = "Greetings, Earthling"
 
 print(greeting) // Will print new greeting
+```
+
+## Sample D-2
+
+```swift
+//
+// 
+//  The following code does not compile.
+//
+// 1) Explain clearly why
+// 2) Fix the code
+
+let x = 17
+x += 3
+print(x)
+
+// 1) Why?
+//
+// x is declared using let, 
+//   which makes it a constant that can't be changed
+//
+// 2) Fix
+//
+// Change let x to var x
 ```
