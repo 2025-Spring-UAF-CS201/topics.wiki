@@ -102,3 +102,35 @@ print("I have \(apples) apples")
 // This will print:
 // I have 3 apples
 ```
+
+## D-4
+
+// 1) Write a function 
+//    called isOdd 
+//    that takes an Int as a parameter
+//    and returns a Boolean
+//    (true if odd, otherwise even)
+
+func isOdd(number: Int) -> Bool {
+
+    if number % 2 != 0 {
+        return true
+    } else {
+        return false
+    }
+    
+}
+
+// 2) Call the function
+//
+if isOdd(number: 7) {
+    print("7 is odd")
+}
+
+// 3) What are the four parts of every function?
+//    Identify these four parts in the function above
+//
+// - function name: isOdd
+// - function parameters: (number: Int)
+// - function return type: Bool
+// - function body: everything between {}
