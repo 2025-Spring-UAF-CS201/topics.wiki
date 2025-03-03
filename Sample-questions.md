@@ -59,3 +59,29 @@ print(x)
 //
 // Change let x to var x
 ```
+
+## Sample D-3
+
+```swift
+let label = "The width is"
+
+// 1) What is the type of label?
+//    String
+
+let width = 94
+
+// 2) What is the type of width?
+//    Int
+
+let widthLabel = label + width
+
+// 3) The code above doesn't compile.
+//   a) Explain why
+//      The code is trying to use + on a String and an Int.
+//      Swift won't automatically convert an Int to a String
+//
+//   b) Fix the error
+//      Explicitly convert width to a String
+//
+// let widthLabel = label + String(width)
+```
