@@ -41,8 +41,6 @@ print(greeting) // Will print new greeting
 ## Sample D-2
 
 ```swift
-//
-// 
 //  The following code does not compile.
 //
 // 1) Explain clearly why
