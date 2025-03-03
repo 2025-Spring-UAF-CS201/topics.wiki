@@ -103,7 +103,7 @@ print("I have \(apples) apples")
 // I have 3 apples
 ```
 
-## D-4
+## Sample D-5
 
 ```swift
 // 1) Write a function 
