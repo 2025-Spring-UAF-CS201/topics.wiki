@@ -136,3 +136,43 @@ if isOdd(number: 7) {
 // - function return type: Bool
 // - function body: everything between {}
 ```
+
+
+# Part A
+
+## Sample question
+
+```swift
+func printForwards(numbers: [Int]) {
+
+    for number in numbers {
+        print(number)
+    }
+
+}
+
+// Implement the following function
+//
+// Print each item starting with the last one
+//
+// You may only use:
+// - a for loop with a range
+// - subtraction
+// - numbers.count
+// - square brackets to access an array element
+// - print()
+//
+func printBackwards(numbers: [Int]) {
+
+    let lastIndex = numbers.count - 1
+
+    for i in 0...lastIndex {
+
+        print(numbers[ lastIndex - i ])
+
+    }
+
+}
+
+printBackwards(numbers: [10, 9, 8, 7])
+```
